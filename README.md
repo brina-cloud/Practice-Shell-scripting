@@ -49,17 +49,14 @@ students_directory.sh
 Practice making a directory for student cohorts and managing links and permissions.
 
 Example Workflow
-Clone your repo and move into the directory:
-
-git clone https://github.com/yourusername/shell_scripting_practice.git
-cd shell_scripting_practice
-Make a script executable and run it:
 
 chmod +x navigation.sh
 ./navigation.sh
 Add and commit your work:
-
+cd shell_scripting_practice
 git add .
 git commit -m "Add script and comments"
-git push
+git remote add origin https://github.com/brina-cloud/Practice-Shell-scripting.git
+git branch -M main
+git push -u origin main
 This project helps you practice and automate repetitive command-line tasks, making your workflow faster and more efficient!
